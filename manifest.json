@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Drag & Drop PDF & Links",
+  "version": "1.0",
+  "description": "Drag and drop PDFs and links into a Chrome side panel and parse PDFs.",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "side_panel": {
+    "default_path": "sidebar.html"
+    ,"default_width": 200
+    
+  }
+}
